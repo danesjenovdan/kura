@@ -27,6 +27,6 @@ export default class extends TextScreen {
   }
 
   continue() {
-    window.location.href = 'https://imasjajca.si/';
+    window.location.href = 'https://glas-ljudstva.si/novice/48/pomagajmo-zbrati-podpise-za-referendum-proti-mucenju-zivali/';
   }
 }
